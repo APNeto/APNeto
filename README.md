@@ -66,7 +66,7 @@ When I'm away from the terminal, you'll usually find me:
 - 🎹 Playing **classical and modern piano pieces** (currently mastering new repertory).
 - 🎾 On the court playing **tennis**, running, or working out at the gym.
 - 🇩🇪 Diving into **German grammar and vocabulary**.
-- ☕ Enjoying specialty coffee while exploring new system design patterns or tech books.
+- 📚 Exploring new system design patterns, software engineering history, and tech literature.
 
 ---
 
